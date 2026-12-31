@@ -1,0 +1,8 @@
+{
+    "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+    "python.terminal.executeInFileDir": true,
+    "python.analysis.extraPaths": [
+        "${workspaceFolder}/module_1_modules_packages/modules",
+        "${workspaceFolder}/module_1_modules_packages/packages"
+    ]
+}

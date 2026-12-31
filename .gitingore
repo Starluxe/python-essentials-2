@@ -1,0 +1,26 @@
+# Virtual environment
+
+.venv/
+venv/
+env/
+
+# Python bytecode and cache files
+
+**pycache**/
+_.py[cod]
+_$py.class
+
+# Personal IDE configuration (optional, you can remove this if you want to share .vscode)
+
+.vscode/
+.idea/
+
+# OS-generated files
+
+.DS_Store
+Thumbs.db
+
+# Temporary test files (Module 4)
+
+_.log
+_.tmp
